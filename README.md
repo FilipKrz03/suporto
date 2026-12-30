@@ -1,5 +1,7 @@
 # 🤖 Suporto
 
+# Status: Archived (2026) — no longer hosted or actively maintained. Code and screenshots kept as a technical reference.
+
 ![Hero with user question](images/hero_with_question.png)
 
 **Suporto** is an AI-powered chat assistant that helps companies automate customer service using their own knowledge base.  
@@ -47,19 +49,12 @@ The goal was to create a scalable, production-grade solution that blends **AI re
 
 ## 📈 Usage
 
-- +100 real user conversations handled  
+- +3000 real user conversations handled  
 ---
 
 ## 🧭 Vision
 
 The long-term goal is to make customer support automation **accessible and brand-personalized**, helping small and medium businesses offer AI assistance that actually sounds like *them*
-
----
-
-## 📬 Contact
-
-Got questions or feedback? Reach out here:  
-👉 [https://www.suporto.co/#contact](https://www.suporto.co/#contact)
 
 ---
 
